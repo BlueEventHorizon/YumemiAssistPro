@@ -1,0 +1,50 @@
+--swiftversion 6.0
+
+# format options
+--allman false
+--binarygrouping none
+--commas inline
+--comments indent
+--decimalgrouping 3
+--elseposition same-line
+--empty void
+--exponentcase lowercase
+--exponentgrouping disabled
+--fractiongrouping disabled
+--header ignore
+--hexgrouping none
+--hexliteralcase uppercase
+--ifdef indent
+--indent 4
+--indentcase false
+--importgrouping testable-bottom
+--linebreaks lf
+--maxwidth none
+--octalgrouping none
+--operatorfunc spaced
+--patternlet hoist
+--ranges no-space
+# --self remove
+--semicolons inline
+--stripunusedargs closure-only
+--trimwhitespace always
+--wraparguments preserve
+--wrapcollections preserve
+--trailingclosures
+
+# disable
+
+--disable redundanttype
+--disable redundantRawValues
+--disable trailingCommas
+--disable wrapMultilineStatementBraces
+--disable blankLinesAroundMark
+--disable enumNamespaces
+--disable strongOutlets
+--disable redundantSelf  # <-> --self remove
+
+# rules
+--enable isEmpty
+
+# file options
+--exclude BuildTools

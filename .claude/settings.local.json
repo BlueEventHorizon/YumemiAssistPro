@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./BuildTools/scripts_for_AI/buildForAI.sh:*)",
+      "Bash(grep:*)",
+      "Bash(ls:*)",
+      "Bash(./BuildTools/Package/scripts_for_AI/execFormatAndLintForAI.sh:*)",
+      "Bash(xcodebuild test:*)",
+      "Bash(find:*)",
+      "mcp__figma-dev-mode-mcp-server__get_image",
+      "mcp__figma-dev-mode-mcp-server__get_code",
+      "mcp__figma-dev-mode-mcp-server__get_variable_defs",
+      "mcp__figma-dev-mode-mcp-server__get_code_connect_map"
+    ],
+    "deny": []
+  }
+}

@@ -1,0 +1,26 @@
+//
+//  EmbeddedFramework.xcconfig
+//  TemplateApp
+//
+//  Created by k_terada on 2025/07/05.
+//
+
+// Configuration settings file format documentation can be found at:
+// https://developer.apple.com/documentation/xcode/adding-a-build-configuration-file-to-your-project
+
+#include "Common.xcconfig"
+
+// バンドル ID
+PRODUCT_BUNDLE_IDENTIFIER[config=Debug-Dev] = $(COMPANY_IDENTIFIER_FOR_DEBUG).$(BUNDLE_NAME).$(TARGET_NAME)
+PRODUCT_BUNDLE_IDENTIFIER[config=Debug-Stg] = $(COMPANY_IDENTIFIER_FOR_DEBUG).$(BUNDLE_NAME).$(TARGET_NAME)
+PRODUCT_BUNDLE_IDENTIFIER[config=Debug-Prod] = $(COMPANY_IDENTIFIER_FOR_DEBUG).$(BUNDLE_NAME).$(TARGET_NAME)
+PRODUCT_BUNDLE_IDENTIFIER[config=Release-Dev] = $(COMPANY_IDENTIFIER_FOR_RELEASE).$(BUNDLE_NAME).$(TARGET_NAME)
+PRODUCT_BUNDLE_IDENTIFIER[config=Release-Stg] = $(COMPANY_IDENTIFIER_FOR_RELEASE).$(BUNDLE_NAME).$(TARGET_NAME)
+PRODUCT_BUNDLE_IDENTIFIER[config=Release-Prod] = $(COMPANY_IDENTIFIER_FOR_RELEASE).$(BUNDLE_NAME).$(TARGET_NAME)
+
+DEVELOPMENT_TEAM[config=Debug-Dev] = $(DEBUG_DEVELOPMENT_TEAM)
+DEVELOPMENT_TEAM[config=Debug-Stg] = $(DEBUG_DEVELOPMENT_TEAM)
+DEVELOPMENT_TEAM[config=Debug-Prod] = $(DEBUG_DEVELOPMENT_TEAM)
+DEVELOPMENT_TEAM[config=Release-Dev] = $(RELEASE_DEVELOPMENT_TEAM)
+DEVELOPMENT_TEAM[config=Release-Stg] = $(RELEASE_DEVELOPMENT_TEAM)
+DEVELOPMENT_TEAM[config=Release-Prod] = $(RELEASE_DEVELOPMENT_TEAM)

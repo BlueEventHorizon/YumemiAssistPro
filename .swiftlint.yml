@@ -1,0 +1,123 @@
+# SwiftLint設定ファイル
+
+# 対象ディレクトリ
+included:
+  - App
+  - Domain
+  - Infrastructure
+  - DI
+  - Tools
+  - View
+
+# 除外ディレクトリ
+excluded:
+  - BuildTools
+  - .build
+  - Pods
+  - Carthage
+  - DerivedData
+  - .git
+  - build
+  - "**/.build"
+  - "**/Tests"
+  - "**/UITests"
+  - "**/*Tests"
+
+# 無効化するルール
+disabled_rules:
+  - todo # TODOコメントを許可
+  - trailing_whitespace # 末尾の空白を許可（自動フォーマッタに任せる）
+  - line_length # 行の長さ制限を無効化
+
+# オプトインルール（有効化するルール）
+opt_in_rules:
+  - empty_count
+  - empty_string
+  - closure_end_indentation
+  - closure_spacing
+  - collection_alignment
+  - contains_over_filter_count
+  - contains_over_filter_is_empty
+  - discouraged_object_literal
+  - empty_collection_literal
+  - empty_xctest_method
+  - explicit_init
+  - first_where
+  - force_unwrapping
+  - implicit_return
+  - last_where
+  - legacy_random
+  - literal_expression_end_indentation
+  - multiline_arguments
+  - multiline_function_chains
+  - multiline_literal_brackets
+  - multiline_parameters
+  - multiline_parameters_brackets
+  - operator_usage_whitespace
+  - overridden_super_call
+  - pattern_matching_keywords
+  - prefer_self_type_over_type_of_self
+  - redundant_nil_coalescing
+  - redundant_type_annotation
+  - toggle_bool
+  - trailing_closure
+  - unneeded_parentheses_in_closure_argument
+  - yoda_condition
+
+# ルール設定
+identifier_name:
+  min_length:
+    error: 1 # 1文字の変数名を許可（i, j など）
+  excluded: # 除外する名前
+    - id
+    - ID
+    - URL
+    - url
+    
+type_name:
+  min_length:
+    warning: 3
+    error: 2
+  max_length:
+    warning: 50
+    error: 60
+    
+function_body_length:
+  warning: 60
+  error: 100
+  
+file_length:
+  warning: 500
+  error: 1000
+  
+type_body_length:
+  warning: 300
+  error: 500
+  
+cyclomatic_complexity:
+  warning: 15
+  error: 25
+  
+nesting:
+  type_level:
+    warning: 2
+    error: 3
+  function_level:
+    warning: 3
+    error: 5
+
+# カスタムルール
+custom_rules:
+  japanese_comment:
+    name: "Japanese Comment"
+    regex: '\/\/[^\n]*[a-zA-Z]{10,}' # 英語のみのコメントを検出
+    message: "コメントは日本語で記述してください"
+    severity: warning
+    match_kinds:
+      - comment
+      
+  mark_format:
+    name: "MARK Format"
+    regex: '\/\/\s*MARK:\s*(?!-)' # MARK: の後に - がない場合
+    message: "MARK: の後には - を付けてください (例: // MARK: - Section)"
+    severity: warning
